@@ -1,0 +1,156 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #eef3f9;
+    color: #243247;
+}
+
+.navbar {
+    background: linear-gradient(90deg, #142d4e, #2563a6);
+    color: white;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    box-shadow: 0 3px 10px #0002;
+}
+
+.navbar h2 {
+    color: white;
+    margin: 0;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    margin-left: 22px;
+    font-weight: bold;
+}
+
+.navbar a:hover {
+    color: #93c5fd;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 35px auto;
+    padding: 25px;
+}
+
+h1 {
+    color: #173e68;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+h2, h3 {
+    color: #1e4e7a;
+    margin-bottom: 18px;
+}
+
+.dashboard {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.stat-card {
+    background: linear-gradient(135deg, #2563a6, #173e68);
+    color: white;
+    padding: 35px;
+    width: 260px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 5px 15px #1e3a5f30;
+}
+
+.stat-card h2,
+.stat-card h3 {
+    color: white;
+}
+
+.stat-card h1 {
+    color: white;
+    font-size: 38px;
+}
+
+.form {
+    background: white;
+    padding: 28px;
+    margin: 25px auto;
+    width: 100%;
+    max-width: 550px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px #00000012;
+}
+
+input, textarea, select {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+input:focus, textarea:focus, select:focus {
+    outline: none;
+    border-color: #2563a6;
+}
+
+button {
+    background: #2563a6;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background: #173e68;
+}
+
+button:disabled {
+    background: #94a3b8;
+    cursor: not-allowed;
+}
+
+.delete-btn {
+    background: #dc3545;
+}
+
+.delete-btn:hover {
+    background: #b91c1c;
+}
+
+.event-card {
+    background: white;
+    padding: 24px;
+    margin: 18px auto;
+    max-width: 850px;
+    border-left: 5px solid #2563a6;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px #00000010;
+}
+
+footer {
+    background: #142d4e;
+    color: white;
+    text-align: center;
+    padding: 22px;
+    margin-top: 50px;
+    line-height: 1.8;
+}
